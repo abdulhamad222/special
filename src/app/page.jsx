@@ -11,11 +11,13 @@ export default function Home() {
   // MEMORY CARDS
 
   const memories = [
-    "Every moment spent together became a beautiful memory 💖",
 
-    "The laughs, the talks, and the little moments made everything special ✨",
+  "Every moment spent together became a beautiful memory 💖",
 
-    "I hope we create many more unforgettable memories together forever 💌"
+  "The laughs, the talks, and the little moments we shared made those days so special ✨",
+
+  "I wish we could create many more beautiful memories together 💌"
+
   ];
 
 
@@ -437,7 +439,7 @@ drop-shadow-lg
 
 >
 
-Will You Forever Be Mine?
+Can You Feel The Same About These Memories? 💖
 
 </h1>
 
@@ -449,14 +451,13 @@ Will You Forever Be Mine?
 className="
 mt-2
 text-3xl
-sm:text-4xl
-md:text-5xl
-font-bold
+sm:text-xl
+md:text-3xl
 "
 
 >
 
-FAIZA
+Everything feels different when someone becomes a special part of your life ✨<br />FAIZA
 
 </h2>
 
@@ -464,7 +465,7 @@ FAIZA
 
 <p className="mt-5 text-sm sm:text-base">
 
-From : Moez💌
+I just wanted to share these little memories with you, because some moments are too special to forget 💌<br /> From : Moez💌
 
 </p>
 
